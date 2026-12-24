@@ -6,7 +6,7 @@ fixed everything reachable from the code; these need your dashboard access.
 ## 🔴 Do today — security
 
 1. **Rotate `ADMIN_PASSWORD` in Vercel.**
-   The old default `popupco-admin-2025` has been sitting in `env.example` in
+   The old default has been sitting in `env.example` in
    plaintext (committed to git) since the project started — anyone who's seen
    the repo could log into `/admin` and read every applicant's name/email/phone/address.
    - Vercel dashboard → popupco project → Settings → Environment Variables
